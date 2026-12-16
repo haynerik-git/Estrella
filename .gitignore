@@ -1,0 +1,9 @@
+.env
+node_modules
+estrella-service/node_modules
+estrella-service/.env
+estrella-service/dist
+estrella-next/node_modules
+estrella-next/.next
+estrella-next/.env.local
+uploads/
